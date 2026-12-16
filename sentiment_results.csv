@@ -1,0 +1,9 @@
+Review,Score,Sentiment
+The product is amazing,0.5859,Positive
+I love this service,0.6369,Positive
+Very bad experience,-0.5849,Negative
+The quality is poor,-0.4767,Negative
+The product is okay,0.2263,Positive
+Excellent customer support,0.7506,Positive
+Not satisfied with the product,-0.3252,Negative
+The service is good,0.4404,Positive
